@@ -5,4 +5,4 @@ The artificial features from the X-ray imaging system can be considered a featur
 
 Some image-loading functions (i.e., psana) only work if you have access to S3DF at SLAC. Avoid using those functions if you don’t have access.
 
-Our training works best with mode-normalized images because we trained the model only on the sample region. For accurate X-ray transmission measurements, we still use percentile normalization on the output images.
+Our training works best with mode-normalized images because we trained the model only on the sample region. For accurate X-ray transmission measurements, we still use percentile normalization on the full output images.
